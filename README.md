@@ -1,113 +1,18 @@
-<div align="center">
+# 💫 About Me:
+- 🔭 I'm currently working on AegisMind, a multi-agent NLP system that tracks mental-health check-ins and flags deterioration early (Python, Flask, Supabase, Groq LLM), plus ML projects in progress<br>- 👯 I'm looking to collaborate on AI/ML and NLP projects, hackathons, and open-source work<br>- 🤝 I'm looking for help with moving from rule-based scoring to trained ML models (scikit-learn, explainability with SHAP) and with finding a remote AI/ML internship<br>- 🌱 I'm currently learning machine learning with Python (NumPy, Pandas), model evaluation, and ML deployment<br>- 💬 Ask me about MERN stack development, building Servix (SLA-based ticket automation), AegisMind, and design for tech events (Figma, Canva)<br>- ⚡ Fun fact: I lead design at Club Sierra BMU and enjoy sports
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<h1>lakshay-bhargav3761</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
 
-<p><a href="https://github.com/lakshay-bhargav3761">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/250823283?v=4" width="180" alt="lakshay-bhargav3761 GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_okay.lakshay) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Lakshay Bhargav) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:lakshaybhargav45@gmail.com) 
 
-<h2>What teams can evaluate quickly</h2>
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=lakshay-bhargav3761&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=lakshay-bhargav3761&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=lakshay-bhargav3761&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · TypeScript · CSS</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>8 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>44 contributions · 17 active days</p></td>
-</tr>
-</table>
+---
+[![](https://komarev.com/ghpvc/?username=lakshay-bhargav3761&icon=1&color=9)](https://visitcount.itsvg.in)
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>8</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>44</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lakshay-bhargav3761"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=lakshay-bhargav3761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250823283%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=lakshay-bhargav3761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250823283%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="lakshay-bhargav3761 GitHub proof metrics" />
-</picture></a>
-</p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=lakshay-bhargav3761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250823283%3Fv%3D4&repos=lakshay-bhargav3761%2FDeadline-Buddy%2Clakshay-bhargav3761%2Fexpense-tracker%2Clakshay-bhargav3761%2FokDriver-DVR%2Clakshay-bhargav3761%2FPortfolio&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=lakshay-bhargav3761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250823283%3Fv%3D4&repos=lakshay-bhargav3761%2FDeadline-Buddy%2Clakshay-bhargav3761%2Fexpense-tracker%2Clakshay-bhargav3761%2FokDriver-DVR%2Clakshay-bhargav3761%2FPortfolio&v=recruiter-projects-1&mode=dark" width="100%" alt="lakshay-bhargav3761 selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/lakshay-bhargav3761/Deadline-Buddy">Deadline-Buddy</a></h3>
-<p>Task manager website for students.</p>
-<p><sub>CSS · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/lakshay-bhargav3761/Deadline-Buddy">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/lakshay-bhargav3761/expense-tracker">expense-tracker</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/lakshay-bhargav3761/okDriver-DVR">okDriver-DVR</a></h3><p>Playback Management System for cars.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/lakshay-bhargav3761/Portfolio">Portfolio</a></h3><p>This is my personal portfolio website.</p><p><sub>CSS · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=lakshay-bhargav3761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250823283%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=lakshay-bhargav3761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250823283%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="lakshay-bhargav3761 technology stack" />
-</picture>
-</p>
-
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>55% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>13% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>11% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>10% of public code</sub></td>
-<td width="20%" align="center"><strong>Java</strong><br /><sub>4% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=lakshay-bhargav3761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250823283%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=lakshay-bhargav3761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250823283%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="lakshay-bhargav3761 contribution activity" />
-</picture>
-</p>
-
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/lakshay-bhargav3761">GitHub</a></td>
-</tr>
-</table>
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
