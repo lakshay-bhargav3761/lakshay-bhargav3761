@@ -4,7 +4,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- <em>I build web apps and AI stuff that actually work, mostly in Python and MERN.</em>
+<em>I build web apps and AI stuff that actually work, mostly in Python and MERN.</em>
 
 
 ## 📊 GitHub Stats & Trophies
