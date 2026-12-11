@@ -3,7 +3,6 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · lakshay-bhargav3761</sub></p>
 <h1>lakshay-bhargav3761</h1>
 <h2>Frontend or full-stack engineer</h2>
 <p>Building useful software and sharing the work in public.</p>
@@ -112,4 +111,3 @@
 </tr>
 </table>
 
-<p align="center"><sub>lakshay-bhargav3761 · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lakshay-bhargav3761">GitSkins</a></sub></p>
